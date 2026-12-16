@@ -4,6 +4,10 @@ This project analyzes attendance data for 30 employees from January to June 2026
 
 ---
 
+## Live Dashboard
+
+[Click here to view the live interactive dashboard](https://monuyadav202403146-lang.github.io/WFH-Attendance-Dashboard/)
+
 ## Files
 
 | File | Description |
