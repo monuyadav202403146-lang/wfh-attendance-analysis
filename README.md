@@ -4,9 +4,7 @@ This project analyzes attendance data for 30 employees from January to June 2026
 
 ---
 
-## Live Dashboard
 
-[Click here to view the live interactive dashboard](https://monuyadav202403146-lang.github.io/WFH-Attendance-Dashboard/)
 
 ## Files
 
@@ -135,8 +133,11 @@ display(df)
 - **Productivity Differences:** 4 employees have productivity at least 5 percentage points lower when working from home: Suresh Pawar, Sneha Iyer, Gaurav Jain, and Priya Sharma.
 - **Attendance Risks:** 3 employees have attendance rates below 95%: Rohan Mehta, Priya Sharma, and Tanvi Kamat.
 
----
 
+---
+## Live Dashboard
+
+[Click here to view the live interactive dashboard](https://monuyadav202403146-lang.github.io/WFH-Attendance-Dashboard/)
 ## 📊 Final Dashboard
 
 <img width="1721" height="972" alt="Attendance Dashboard" src="https://github.com/user-attachments/assets/88b0be84-9e57-47bb-9e35-53a324c03676" />
