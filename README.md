@@ -113,6 +113,9 @@ The following data cleaning operations were performed:
 ---
  
 ## 📊 Final Dashboard
+<img width="1721" height="972" alt="image" src="https://github.com/user-attachments/assets/88b0be84-9e57-47bb-9e35-53a324c03676" />
+<img width="1601" height="427" alt="image" src="https://github.com/user-attachments/assets/1eb9d561-cb14-4238-91b2-a11470efc751" />
+
 
 
 
