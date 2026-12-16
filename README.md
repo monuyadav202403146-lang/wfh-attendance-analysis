@@ -131,12 +131,6 @@ display(df)
 - **Productivity Differences:** 4 employees have productivity at least 5 percentage points lower when working from home: Suresh Pawar, Sneha Iyer, Gaurav Jain, and Priya Sharma.
 - **Attendance Risks:** 3 employees have attendance rates below 95%: Rohan Mehta, Priya Sharma, and Tanvi Kamat.
 
-## Important Notes
-
-- The dataset is sample data covering January–June 2026. For real-world use, replace the `raw_attendance` table data with actual company attendance records using the same column structure.
-- The employee lists in Excel sheets Q8, Q9, and Q11 were manually determined from the current dataset. Although numerical results update when the data changes, the employee lists will not automatically update.
-- Dashboard chart Y-axis ranges are fixed (for example, attendance charts use a 90–100 range). If the dataset changes significantly, the chart axis ranges may need manual adjustment.
-
 ---
 
 ## 📊 Final Dashboard
