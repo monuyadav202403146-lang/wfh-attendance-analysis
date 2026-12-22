@@ -136,7 +136,9 @@ display(df)
 
 ---
 ## Live Dashboard
-https://monuyadav202403146-lang.github.io/wfh-attendance-analysis/index.html?utm_source=chatgpt.com
+## 🚀 Live Dashboard
+
+[Click Here to View Live Dashboard](https://monuyadav202403146-lang.github.io/wfh-attendance-analysis/index.html)
 
 ## 📊 Final Dashboard
 
